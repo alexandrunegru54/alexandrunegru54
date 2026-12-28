@@ -29,4 +29,4 @@ I build web applications end to end, from the data model and APIs to the user in
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/alexandru-negru-6431b5209) | [alexandrunegru54@gmail.com](mailto:alexandrunegru54@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/negru-alexandru-6431b5209) | [alexandrunegru54@gmail.com](mailto:alexandrunegru54@gmail.com)
