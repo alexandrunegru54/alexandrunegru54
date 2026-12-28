@@ -23,7 +23,7 @@ I build web applications end to end, from the data model and APIs to the user in
 
 ## Featured project
 
-**[SkillMap](https://github.com/alexandrunegru54/skillmap-server)**: backend of an online learning platform, built for my Bachelor's thesis on application optimization. It covers course creation and management, text and video lessons, and role-based access.
+**[SkillMap](https://github.com/alexandru-negru/skillmap-server)**: backend of an online learning platform, built for my Bachelor's thesis on application optimization. It covers course creation and management, text and video lessons, and role-based access.
 
 `.NET 9` `ASP.NET Boilerplate` `EF Core` `PostgreSQL`
 
